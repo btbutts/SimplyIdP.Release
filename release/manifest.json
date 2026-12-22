@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "0.0.1",
+  "publishedAt": "2026-12-22T05:08:10Z",
+  "schemaChange": false,
+  "minFromVersion": "0.0.0",
+  "baseUrl": "https://github.com/btbutts/SimplyIdP.Release/releases/download/v0.0.1",
+  "source": {
+    "repo": "btbutts/SimplyIdP",
+    "commit": "e96bf0ba2c120962d925a39d79f1002ce9cfeb24"
+  },
+  "artifacts": [
+    {
+      "node": "coordinator",
+      "arch": "linux-arm64",
+      "file": "simplyidp-coordinator-0.0.1-linux-arm64.tar.gz",
+      "sha256": "d5624ae66fe6e0776eaab332c1e38b63556d3a3f86e19a1c09caf4e87075020e",
+      "size": 90483046
+    },
+    {
+      "node": "admin-host",
+      "arch": "linux-arm64",
+      "file": "simplyidp-admin-host-0.0.1-linux-arm64.tar.gz",
+      "sha256": "81dbe863744f193c5536f9e8538a7b99dae5f88977b006560f226a62e380f47e",
+      "size": 22535154
+    }
+  ]
+}
