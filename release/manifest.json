@@ -7,57 +7,57 @@
   "baseUrl": "https://github.com/btbutts/SimplyIdP.Release/releases/download/v0.0.1",
   "source": {
     "repo": "btbutts/SimplyIdP",
-    "commit": "e139f4d784ecf21c5a6223b36f32f9afe417076f"
+    "commit": "87e8c665c88c886bd8f61797769cf029b301f3d1"
   },
   "artifacts": [
     {
       "node": "admin-host",
       "arch": "linux-arm64",
       "file": "simplyidp-admin-host-0.0.1-linux-arm64.tar.gz",
-      "sha256": "9c775835484c4d1d67789bc438358890cad9ccc52b491e1403714f0a48e32bf2",
-      "size": 22534368,
-      "commit": "e139f4d784ecf21c5a6223b36f32f9afe417076f"
+      "sha256": "70d8e215192c15994ff230367a9a50055992e0c9c39a5fd69118ad2889835916",
+      "size": 21846867,
+      "commit": "87e8c665c88c886bd8f61797769cf029b301f3d1"
     },
     {
       "node": "admin-host",
       "arch": "linux-x64",
       "file": "simplyidp-admin-host-0.0.1-linux-x64.tar.gz",
-      "sha256": "88c8b1f46853f10d5d8554d0588538b5117480b5c7f9359e9fc218ee08f3d90c",
-      "size": 22988377,
-      "commit": "e139f4d784ecf21c5a6223b36f32f9afe417076f"
+      "sha256": "c24c25df4e7eb293ecfde88f10c8e4bc845cdfe9297e2a5123a71b4429fd145d",
+      "size": 22267445,
+      "commit": "87e8c665c88c886bd8f61797769cf029b301f3d1"
     },
     {
       "node": "agent",
       "arch": "linux-arm64",
       "file": "simplyidp-agent-0.0.1-linux-arm64.tar.gz",
-      "sha256": "4d67c9e442a7f642de6a53cacd4c32802d8c0dbcc25edba00c356eb28d816050",
-      "size": 4762816,
-      "commit": "e139f4d784ecf21c5a6223b36f32f9afe417076f"
+      "sha256": "c3349ec8e88a751c9c96379f5fddccb084daa3bbc3f0d7ac9cb5f26852706a4c",
+      "size": 4762815,
+      "commit": "87e8c665c88c886bd8f61797769cf029b301f3d1"
     },
     {
       "node": "agent",
       "arch": "linux-x64",
       "file": "simplyidp-agent-0.0.1-linux-x64.tar.gz",
-      "sha256": "f432d5e11a62770efc153b56749ab80248461c29ac5fff0d1c038c39fe43c12c",
-      "size": 5058635,
-      "commit": "e139f4d784ecf21c5a6223b36f32f9afe417076f"
+      "sha256": "19254ebb9b47ef3bb2f40a4018316576584bdaa5321eacffed6f5aa46ec8fd9f",
+      "size": 5058633,
+      "commit": "87e8c665c88c886bd8f61797769cf029b301f3d1"
     },
     {
       "node": "coordinator",
       "arch": "linux-arm64",
       "file": "simplyidp-coordinator-0.0.1-linux-arm64.tar.gz",
-      "sha256": "c8ef165f535e1889e175b2adf8afc8b69bbe4e3886094bd0352ab10a9aa33958",
-      "size": 90500929,
-      "commit": "e139f4d784ecf21c5a6223b36f32f9afe417076f"
+      "sha256": "0a44f06c387e36cedfe177a0bea76ac190055d0ffa63d2e7124896b9f03b7bf8",
+      "size": 90506147,
+      "commit": "87e8c665c88c886bd8f61797769cf029b301f3d1"
     },
     {
       "node": "coordinator",
       "arch": "linux-x64",
       "file": "simplyidp-coordinator-0.0.1-linux-x64.tar.gz",
-      "sha256": "376f5701914bf79a671f0ba09085161e34ddb553228b73aafcf787b2790a0d34",
-      "size": 95158032,
-      "commit": "e139f4d784ecf21c5a6223b36f32f9afe417076f"
+      "sha256": "890fe6b9f81a876184098a29d9b22d549cc687b63df814861d89d5844e689122",
+      "size": 95179408,
+      "commit": "87e8c665c88c886bd8f61797769cf029b301f3d1"
     }
   ],
-  "updatedAt": "2026-12-23T12:31:01Z"
+  "updatedAt": "2026-12-24T15:45:00Z"
 }
